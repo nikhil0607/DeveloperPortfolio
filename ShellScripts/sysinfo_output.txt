@@ -1,0 +1,13 @@
+==============================================
+Name: Nikhil Gupta | Roll No: 2601730264 | Date: Thu Dec  3 06:08:56 UTC 2026
+==============================================
+CPU Model : Intel(R) Core(TM) Ultra 5 125H
+CPU Cores : 18
+Memory    : Total 7.5Gi, Used 574Mi
+Top 3 processes by CPU:
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root          97  0.0  0.1  35304 12356 ?        Ss   05:25   0:00 /usr/lib/systemd/systemd-udevd
+root           1  0.0  0.1  24236 15512 ?        Ss   05:25   0:00 /sbin/init
+nicks67      530  0.0  0.0   6376  5724 pts/0    Ss   05:30   0:00 -bash
+==============================================
+Report generated successfully
