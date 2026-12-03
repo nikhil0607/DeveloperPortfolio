@@ -1,0 +1,55 @@
+total 72
+drwxr-x--- 10 nicks67 nicks67 4096 Dec  3 05:36 .
+drwxr-xr-x  3 root    root    4096 Oct  5 12:59 ..
+-rw-------  1 nicks67 nicks67 3901 Dec  3 05:30 .bash_history
+-rw-r--r--  1 nicks67 nicks67  220 Oct  5 12:59 .bash_logout
+-rw-r--r--  1 nicks67 nicks67 3822 Nov  2 02:04 .bashrc
+drwxr-x---  6 nicks67 nicks67 4096 Nov  2 02:23 .cache
+drwxr-x---  5 nicks67 nicks67 4096 Nov  2 02:04 .config
+-rw-r--r--  1 nicks67 nicks67   64 Dec  3 05:35 .gitconfig
+drwx------  3 nicks67 nicks67 4096 Oct 31 03:34 .local
+-rw-rw-r--  1 nicks67 nicks67    0 Dec  3 05:15 .motd_shown
+-rw-r--r--  1 nicks67 nicks67  807 Oct  5 12:59 .profile
+drwxr-xr-x  8 nicks67 nicks67 4096 Dec  3 05:39 DeveloperPortfolio
+drwxr-xr-x  2 nicks67 nicks67 4096 Oct 30 14:42 Dorara
+drwxr-xr-x  7 nicks67 nicks67 4096 Oct 31 03:41 Downloads
+drwxr-xr-x  2 nicks67 nicks67 4096 Oct 31 03:40 cse103_backups
+drwxr-xr-x  3 nicks67 nicks67 4096 Oct 31 03:05 cse103_lab
+-rw-r--r--  1 nicks67 nicks67    1 Nov  2 04:12 nano
+-rwxr-xr-x  1 nicks67 nicks67  138 Nov  2 05:01 script.sh
+-rw-r--r--  1 nicks67 nicks67  210 Nov  2 05:05 systemreport.sh
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.0  0.1  24236 15476 ?        Ss   05:25   0:00 /sbin/init
+root           2  0.0  0.0   3820  2524 hvc0     Sl+  05:25   0:00 /init
+root           3  0.0  0.0   3680  2220 hvc0     S+   05:25   0:00 init-watcher
+root           9  0.0  0.0   4004  2468 hvc0     Sl+  05:25   0:00 plan9 --control-socket 7 --log-level 4 --server-fd 8 --pipe-fd 10 --log-truncate
+root          50  0.0  0.2  50688 17104 ?        S<s  05:25   0:00 /usr/lib/systemd/systemd-journald
+systemd+      83  0.0  0.1  22448 14484 ?        Ss   05:25   0:00 /usr/lib/systemd/systemd-resolved
+root          97  0.0  0.1  35304 12356 ?        Ss   05:25   0:00 /usr/lib/systemd/systemd-udevd
+root         164  0.0  0.0   2888  2012 ?        Ss   05:25   0:00 /bin/sh /usr/lib/systemd/scripts/chronyd-starter.sh -n -F 1
+root         165  0.0  0.0   4472  3076 ?        Ss   05:25   0:00 /usr/sbin/cron -f -P
+Filesystem      Size  Used Avail Use% Mounted on
+none            3.8G     0  3.8G   0% /usr/lib/modules/6.18.58.1-microsoft-standard-WSL2
+/dev/sdb         97M   97M     0 100% /usr/src/linux-headers-6.18.58.1-microsoft-standard-WSL2
+none            3.8G  4.0K  3.8G   1% /mnt/wsl
+drivers         303G  149G  154G  50% /usr/lib/wsl/drivers
+/dev/sdd       1007G  4.2G  952G   1% /
+none            3.8G   36K  3.8G   1% /mnt/wslg
+none            3.8G     0  3.8G   0% /usr/lib/wsl/lib
+rootfs          3.8G  3.4M  3.8G   1% /init
+none            3.8G  572K  3.8G   1% /run
+none            3.8G     0  3.8G   0% /run/lock
+none            3.8G     0  3.8G   0% /run/shm
+none            3.8G   80K  3.8G   1% /mnt/wslg/versions.txt
+none            3.8G   80K  3.8G   1% /mnt/wslg/doc
+C:\             303G  149G  154G  50% /mnt/c
+D:\             327G  106M  327G   1% /mnt/d
+E:\             324G  106M  324G   1% /mnt/e
+tmpfs           3.8G     0  3.8G   0% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs           766M   16K  766M   1% /run/user/1000
+               total        used        free      shared  buff/cache   available
+Mem:           7.5Gi       561Mi       6.2Gi       4.2Mi       918Mi       6.9Gi
+Swap:          2.0Gi          0B       2.0Gi
